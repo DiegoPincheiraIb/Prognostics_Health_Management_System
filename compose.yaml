@@ -83,7 +83,7 @@ services:
       MODEL_ALIAS: ${MODEL_ALIAS:-champion}
       RUL_ALERT_THRESHOLD: ${RUL_ALERT_THRESHOLD:-30}
     volumes:
-      - ./data:/app/data:ro
+      - ./data:/app/data:ro,z
     depends_on:
       mlflow:
         condition: service_healthy

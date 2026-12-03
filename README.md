@@ -26,6 +26,8 @@ MLflow registra parámetros, particiones, hashes SHA-256, métricas, prediccione
 
 El flujo de Docker Compose requiere Docker Compose, conexión a internet para construir la imagen y los archivos C-MAPSS indicados anteriormente para entrenar:
 
+El volumen de datos del entrenador usa la opción `z` para permitir el acceso en sistemas con SELinux, como Fedora y Bazzite.
+
 ```bash
 cp .env.example .env
 # Los tres archivos oficiales deben estar en data/CMAPSSData/.
