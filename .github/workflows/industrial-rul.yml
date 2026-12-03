@@ -1,9 +1,27 @@
 name: Industrial RUL
 on:
   push:
-    paths: [".github/workflows/industrial-rul.yml"]
+    paths:
+    - 'rul/**'
+    - 'tests/**'
+    - 'dashboard.py'
+    - 'pyproject.toml'
+    - 'Dockerfile'
+    - '.dockerignore'
+    - '.env.example'
+    - 'compose.yaml'
+    - '.github/workflows/industrial-rul.yml'
   pull_request:
-    paths: [".github/workflows/industrial-rul.yml"]
+    paths:
+    - 'rul/**'
+    - 'tests/**'
+    - 'dashboard.py'
+    - 'pyproject.toml'
+    - 'Dockerfile'
+    - '.dockerignore'
+    - '.env.example'
+    - 'compose.yaml'
+    - '.github/workflows/industrial-rul.yml'
   workflow_dispatch:
 
 jobs:
